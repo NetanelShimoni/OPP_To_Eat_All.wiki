@@ -27,5 +27,5 @@ with the help of this class we draw the graph. we creat all the sizes of the win
 in, and create the grpah by the information that we get from the server. in this class we update all the time the graph when the robots move or when robot eat a fruit.  
 
 
-
+<img width="539" alt="T" src="https://user-images.githubusercontent.com/57071074/72688274-153b2500-3b0e-11ea-89c6-584a89ea11e0.png">
 
