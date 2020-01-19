@@ -3,7 +3,7 @@ Welcome to the OPP_To_Eat_All wiki!
 the main purpose of the project is 
 create directed weighted graph with robots and fruits such that the purpose of the robots is to eat as much fruit as possible untill the game end.
 there is some classes that relize the graph:
-# Key classes
+# gameClient
 
 ## Fruit
 * in Fruit class we get from the server all the fruits that Belong to the game that the user choose, and place them on the graph.
