@@ -7,6 +7,7 @@ there is some classes that relize the graph:
 
 ## Fruit
 * in Fruit class we get from the server all the fruits that Belong to the game that the user choose, and place them on the graph.
+we have two type of fruits:banana and apple.(the type of the banana is -1 and the type of the apple is 1). 
 
 ## KML_Logger
 in KML_Logger class we create kml file that show on google earth the path that the robot Passed during the game. 
@@ -16,14 +17,14 @@ in this class we Represent the graph to the screen with all the robots and fruit
 
 ## MyGameGui_Manual
 in this class we Represent the graph to the screen with all the robots and fruit.
-the user need to click on the robot and the Vertex for palce the robot in manual way. 
+the user need to click on the robot and the Vertex he want the robot will go, for place the robot in manual way. 
 
 ## Robot_Algo
-in Robot_Algo class we get from the server all the fruits that Belong to the game that the user choose, and place them on the graph.
+in Robot_Algo class we get from the server all the robots that Belong to the game that the user choose, and place them on the graph. in the automatic verison, all of the robots move all the time to the fruit that close to them and eat as much as possible fruits untill the game end.
 
 ## StdDrow_GUI
 with the help of this class we draw the graph. we creat all the sizes of the window that the graph is represented
-in, and create the grpah by the information that we get from the server.
+in, and create the grpah by the information that we get from the server. in this class we update all the time the graph when the robots move or when robot eat a fruit.  
 
 
 
