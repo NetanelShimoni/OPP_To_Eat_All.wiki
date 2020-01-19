@@ -1,7 +1,7 @@
 Welcome to the OPP_To_Eat_All wiki!
 # itroudction
 the main purpose of the project is 
-create directed weighted graph with robots and fruits such that the purpose of the robots is to eat as much fruit as possible
+create directed weighted graph with robots and fruits such that the purpose of the robots is to eat as much fruit as possible untill the game end.
 there is some classes that relize the graph:
 # Key classes
 
@@ -20,7 +20,7 @@ in this class we Represent the graph to the screen with all the robots and fruit
 the user need to click on the robot and the Vertex he want the robot will go, for place the robot in manual way. 
 
 ## Robot_Algo
-in Robot_Algo class we get from the server all the robots that Belong to the game that the user choose, and place them on the graph. in the automatic verison, all of the robots move all the time to the fruit that close to them and eat as much as possible fruits untill the game end.
+in Robot_Algo class we get from the server all the robots that Belong to the game that the user choose, and place them on the graph. int the bigging we place each robot near fruit So it has a good starting position. in the automatic verison, all of the robots move all the time to the fruit that close to them and eat as much as possible fruits untill the game end.
 
 ## StdDrow_GUI
 with the help of this class we draw the graph. we creat all the sizes of the window that the graph is represented
